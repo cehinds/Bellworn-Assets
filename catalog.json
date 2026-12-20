@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "portal.gate",
+      "type": "image/png",
+      "path": "objects/ed7306b28a9471250ec12fa30385f61f6216931db481f94d50d2d10e5ad0a4aa.png",
+      "sha256": "ed7306b28a9471250ec12fa30385f61f6216931db481f94d50d2d10e5ad0a4aa",
+      "bytes": 2797461
+    },
+    {
+      "id": "portal.seal",
+      "type": "image/png",
+      "path": "objects/2a2beb006959f16bad13e8e197b59552bb33be1356ec1b142c94c8a5aafa9400.png",
+      "sha256": "2a2beb006959f16bad13e8e197b59552bb33be1356ec1b142c94c8a5aafa9400",
+      "bytes": 289169
+    }
+  ]
+}
